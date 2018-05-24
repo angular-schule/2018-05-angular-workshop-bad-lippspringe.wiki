@@ -1,6 +1,6 @@
 Welcome to the 2018-05-angular-workshop-bad-lippspringe wiki!
 
-```
+```ts
 private settings = {
     authServer: 'https://angular-schule.eu.auth0.com',
     clientId: 'myb1GOMpODqAaBnS51F9YWhzL13pSyfx',
@@ -17,4 +17,18 @@ authorize() {
 
   location.href = url;
 }
+```
+
+
+```ts
+  handleAuthentication() {
+    this.route.fragment.pipe(
+      filter(e => !!e),
+      map(fragment => new URLSearchParams(fragment).get('access_token'))
+    ).subscribe(token => {
+        console.log('Token:', token);
+        localStorage.setItem('access_token', token);
+        window.location.hash = '';
+      });
+  }
 ```
