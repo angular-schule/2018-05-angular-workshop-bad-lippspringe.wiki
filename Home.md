@@ -6,6 +6,10 @@ Swagger CLI: https://github.com/angular-schule/2018-05-angular-workshop-bad-lipp
 java -jar swagger-codegen-cli.jar generate -i https://api.angular.schule/swagger.json -l typescript-angular -o ./code -c options.json
 ```
 
+```
+java -jar swagger-codegen-cli.jar generate -i https://api.angular.schule/swagger.json -l typescript-angular -o ./code --additional-properties npmName=@angular-schule/book-monkey-api,snapshot=true,ngVersion=6.0.0
+```
+
 ```ts
 private settings = {
     authServer: 'https://angular-schule.eu.auth0.com',
