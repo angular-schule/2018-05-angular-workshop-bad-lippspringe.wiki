@@ -2,6 +2,9 @@ Welcome to the 2018-05-angular-workshop-bad-lippspringe wiki!
 
 Swagger CLI: https://github.com/angular-schule/2018-05-angular-workshop-bad-lippspringe/files/2038367/swagger-codegen.zip
 
+```
+java -jar swagger-codegen-cli.jar generate -i https://api.angular.schule/swagger.json -l typescript-angular -o ./code
+```
 
 ```ts
 private settings = {
