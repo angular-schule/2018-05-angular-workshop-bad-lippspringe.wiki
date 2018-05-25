@@ -1,5 +1,8 @@
 Welcome to the 2018-05-angular-workshop-bad-lippspringe wiki!
 
+Swagger CLI: https://github.com/angular-schule/2018-05-angular-workshop-bad-lippspringe/files/2038367/swagger-codegen.zip
+
+
 ```ts
 private settings = {
     authServer: 'https://angular-schule.eu.auth0.com',
