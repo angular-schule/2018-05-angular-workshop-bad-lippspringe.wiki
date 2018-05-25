@@ -1,5 +1,13 @@
 Welcome to the 2018-05-angular-workshop-bad-lippspringe wiki!
 
+
+```
+npm install --save @progress/kendo-angular-grid @progress/kendo-angular-dropdowns @progress/kendo-angular-inputs @progress/kendo-angular-dateinputs @progress/kendo-data-query @progress/kendo-angular-intl @progress/kendo-angular-l10n @progress/kendo-drawing @progress/kendo-angular-excel-export @progress/kendo-angular-buttons rxjs-compat@6
+```
+
+----
+
+
 Swagger CLI: https://github.com/angular-schule/2018-05-angular-workshop-bad-lippspringe/files/2038367/swagger-codegen.zip
 
 ```
